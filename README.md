@@ -21,8 +21,8 @@ A fully responsive, multi-page donation website that connects donors with meanin
 
 ### 📢 Campaign Page (`myCampaign.html`)
 * **Full Campaign Detail:** Structured template covering title, date range, and organizer info.
-* **Image Gallery:** Embedded multi-photo grids (`schoolCampaign.jpeg`, `education_Project.jpg`).
-* **Multimedia Integration:** Native HTML5 video and audio appeal layers (`flash-flood-river-193062.mp3`).
+* **Image Gallery:** Embedded multi-photo grids .
+* **Multimedia Integration:** Native HTML5 video and audio appeal layers .
 * **Donation Progress Bar:** Functional custom CSS progress bar showcasing milestone data (**Raised: $6,000 / Goal: $10,000**).
 * **Community Features:** Recent donors list, comments feed, and social share triggers (Facebook, WhatsApp).
 
